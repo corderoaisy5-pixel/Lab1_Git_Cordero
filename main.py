@@ -1,3 +1,7 @@
 print("Lab 1: Version Control")
 print("Author: Aisy Cordero")
 Print("Student ID: TUPM-25-0354")
+print("Lab 1: Version Control")
+print("Author: Aisy Cordero")
+print("Student ID: TUPM-25-0354")
+PRINT("Class Section: [BSME 1B]")
